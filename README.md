@@ -2,6 +2,8 @@
 
 Vello Trade is a **B2B automotive / parts marketplace** delivered as an **Expo (React Native)** mobile app plus a **Node.js + Express + MongoDB** API. Companies, distributors, retailers, and end customers can list inventory, place **marketplace** or **stock-channel** orders, chat in real time, manage invoices and payments, and use a **dealer locator** backed by GeoJSON locations.
 
+This repository holds the **API** and **mobile** app. The **Next.js marketing / web** site is a **separate** checkout beside it on your machine, for example **`/Users/manyashukla/hornvin-smart-business-web`** (sibling of **`/Users/manyashukla/hornvin-smart-business`**).
+
 ---
 
 ## Repository layout
@@ -116,6 +118,18 @@ The HTTP server from `createApp()` also hosts **Socket.IO** with CORS `origin: "
 
 - Node.js **18+**
 - MongoDB (local URI default in code: `mongodb://127.0.0.1:27017/hornvin_users`)
+
+### Web (Next.js)
+
+The web app is **not** in this folder. Clone or open the sibling project, then:
+
+```bash
+cd /Users/manyashukla/hornvin-smart-business-web
+npm install
+npm run dev
+```
+
+(Adjust the path if your home directory or folder name differs.)
 
 ### Server
 
