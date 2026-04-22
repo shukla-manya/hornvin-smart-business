@@ -2,7 +2,7 @@
 
 Vello Trade is a **B2B automotive / parts marketplace** delivered as an **Expo (React Native)** mobile app plus a **Node.js + Express + MongoDB** API. Companies, distributors, retailers, and end customers can list inventory, place **marketplace** or **stock-channel** orders, chat in real time, manage invoices and payments, and use a **dealer locator** backed by GeoJSON locations.
 
-This repository holds the **API** and **mobile** app. The **Next.js marketing / web** site is a **separate** checkout beside it on your machine, for example **`/Users/manyashukla/hornvin-smart-business-web`** (sibling of **`/Users/manyashukla/hornvin-smart-business`**).
+This repository holds the **API** and **mobile** app. The **Next.js marketing / web** site is a **separate** folder beside this clone on your machine, for example **`~/hornvin-smart-business-web`** next to **`~/hornvin-smart-business`**.
 
 ---
 
@@ -124,12 +124,12 @@ The HTTP server from `createApp()` also hosts **Socket.IO** with CORS `origin: "
 The web app is **not** in this folder. Clone or open the sibling project, then:
 
 ```bash
-cd /Users/manyashukla/hornvin-smart-business-web
+cd ~/hornvin-smart-business-web
 npm install
 npm run dev
 ```
 
-(Adjust the path if your home directory or folder name differs.)
+Use the real path to that folder if yours differs.
 
 ### Server
 
